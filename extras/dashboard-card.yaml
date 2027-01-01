@@ -1,5 +1,5 @@
 # Requires the card-mod and button-card custom cards (install both via
-# HACS -> Frontend first). Paste into a dashboard via Edit Dashboard ->
+# the Marketplace first). Paste into a dashboard via Edit Dashboard ->
 # Add Card -> Manual.
 
 type: custom:mod-card

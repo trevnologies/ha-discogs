@@ -6,7 +6,7 @@ The `custom_components/discogs/` integration only gets you three sensors
 (`sensor.discogs_collection`, `sensor.discogs_wantlist`,
 `sensor.discogs_random_record`). Everything in this folder is the extra
 plumbing that turns those sensors into the auto-refreshing dashboard card
-with cover art. **None of this is installed by HACS** — HACS only manages
+with cover art. **None of this is installed by the Marketplace** — the Marketplace only manages
 the `custom_components/discogs/` folder. Everything below is a manual,
 one-time setup on top of it.
 
@@ -148,7 +148,7 @@ text files before the file sensors are force-refreshed.
 
 Requires the [card-mod](https://github.com/thomasloven/lovelace-card-mod)
 and [button-card](https://github.com/custom-cards/button-card) custom
-cards (install both via HACS → Frontend first).
+cards (install both from the Marketplace first).
 
 See `dashboard-card.yaml` — paste its contents into a new card via
 Edit Dashboard → Add Card → Manual.

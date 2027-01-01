@@ -1,6 +1,5 @@
 # Discogs for Home Assistant
 
-[![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
 [![Validate](https://github.com/trevnologies/ha-discogs/actions/workflows/validate.yml/badge.svg)](https://github.com/trevnologies/ha-discogs/actions/workflows/validate.yml)
 
 <p align="center">
@@ -21,25 +20,29 @@ count, and a random record suggestion from your collection.
 
 ## Installation
 
-### HACS (Recommended)
+### Home Assistant Marketplace (Recommended)
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=trevnologies&repository=ha-discogs&category=integration)
+[![Open your Home Assistant instance and open this repository in the Home Assistant Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=trevnologies&repository=ha-discogs&category=integration)
 
-1. Click the badge above — opens your HA instance directly to the "add
-   custom repository" dialog with this repo pre-filled (requires
+1. Click the badge above. It opens your Home Assistant instance directly to
+   this repository in the Marketplace (requires
    [My Home Assistant](https://www.home-assistant.io/integrations/my/),
    on by default for most setups)
-2. Confirm, then find "Discogs" in HACS and install
+2. Install **Discogs**
 3. Restart Home Assistant
 
 Or manually:
 
-1. HACS → Integrations → ⋮ (top right) → Custom repositories
-2. Repository: `https://github.com/trevnologies/ha-discogs`, Category: Integration
-3. Search for "Discogs" and install
+1. **Settings → Marketplace → Add from link**
+2. Repository: `https://github.com/trevnologies/ha-discogs`, Type: **Integration**
+3. Install **Discogs**
 4. Restart Home Assistant
 
-### Manual (no HACS)
+Because it replaces core's built-in Discogs integration (see the
+[FAQ](#faq)), the Marketplace asks you to confirm an extra time before
+installing.
+
+### Manual
 
 Copy `custom_components/discogs` into your `/config/custom_components/`
 directory and restart Home Assistant.
